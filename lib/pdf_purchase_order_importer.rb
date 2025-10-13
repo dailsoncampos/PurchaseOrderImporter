@@ -1,4 +1,4 @@
-require_relative 'purchase_order_importer'
+require_relative "purchase_order_importer"
 
 class PdfPurchaseOrderImporter < PurchaseOrderImporter
   def import(file)

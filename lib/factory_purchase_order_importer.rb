@@ -1,6 +1,6 @@
-require_relative 'xls_purchase_order_importer'
-require_relative 'xml_purchase_order_importer'
-require_relative 'pdf_purchase_order_importer'
+require_relative "xls_purchase_order_importer"
+require_relative "xml_purchase_order_importer"
+require_relative "pdf_purchase_order_importer"
 
 class PurchaseOrderImporterFactory
   def self.build(file)

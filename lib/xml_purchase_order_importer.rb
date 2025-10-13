@@ -1,4 +1,4 @@
-require_relative 'purchase_order_importer'
+require_relative "purchase_order_importer"
 
 class XmlPurchaseOrderImporter < PurchaseOrderImporter
   def import(file)
